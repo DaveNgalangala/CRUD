@@ -1,7 +1,7 @@
 <?php
-require 'config.php';
+require 'config.php'; 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $pdo->prepare('INSERT INTO agent (Nom, Prenom, Age) VALUES (?, ?, ?)')
+    $pdo->prepare('INSERT INTO agent (Nom, Prenom, Age) VALUES (?, ?, ?)') // 
         ->execute([trim($_POST['nom']), trim($_POST['prenom']), (int) $_POST['age']]);
     header('Location: index.php');
     exit;
